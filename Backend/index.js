@@ -1,7 +1,9 @@
 const express = require('express');
+const cors = require('cors');
 const Carrito = require('./models/Carrito')
 const app = express();
 
+app.use(cors());
 app.use(express.json());
 
 app.get('/carrito',async(req,res)=> {
